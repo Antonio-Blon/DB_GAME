@@ -1,0 +1,360 @@
+@import url('https://fonts.googleapis.com/css2?family=Orbitron:wght@600;700;800&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Audiowide&family=Bebas+Neue&family=Russo+One&display=swap');
+
+:root {
+    --beige: #f5f5dc;
+    --azul: #1e3a8a;
+    --blanco: #ffffff;
+    --gris: #e2e8f0;
+}
+
+body {
+    font-family: 'Poppins', sans-serif;
+    background-color: var(--beige);
+    margin: 0;
+    padding: 0;
+}
+
+.navbar-collapse {
+    background-color: #3B82F6;
+    text-align: center;
+    padding: 15px 0;
+    border-radius: 0 0 10px 10px;
+}
+
+.navbar-collapse .nav-link {
+    color: #f5f5dc !important;
+    font-family: 'Orbitron', sans-serif;
+    font-weight: 600;
+    font-size: 1.1rem;
+    text-transform: uppercase;
+    transition: color 0.3s ease, transform 0.3s ease;
+}
+
+.navbar-collapse .nav-link:hover {
+    color: #ffffff !important;
+    transform: scale(1.1);
+    text-shadow: 0 0 8px rgba(255, 255, 255, 0.5);
+}
+
+.navbar {
+    background-color: #3B82F6 !important;
+    /* Azul del diseño */
+    height: 95px;
+    display: flex;
+    align-items: center;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.15);
+}
+
+/* Marca principal */
+.navbar-brand {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    font-family: 'Orbitron', sans-serif;
+    font-weight: 800;
+    font-size: 2.2rem;
+    text-transform: uppercase;
+    color: #f5f5dc !important;
+    letter-spacing: 1.5px;
+    transition: text-shadow 0.3s ease, transform 0.3s ease;
+}
+
+.navbar-brand:hover {
+    text-shadow: 0 0 10px rgba(245, 245, 220, 0.8);
+    transform: scale(1.05);
+}
+
+.navbar-brand-text {
+    color: var(--beige);
+}
+
+/* Logo (si usas img dentro de brand) */
+.navbar-brand img {
+    height: 75px;
+    width: auto;
+    object-fit: contain;
+    border-radius: 10px;
+    transition: transform 0.3s ease;
+}
+
+.navbar-brand img:hover {
+    transform: scale(1.08);
+}
+
+/* Links del menú */
+.navbar-nav .nav-link {
+    color: #f5f5dc !important;
+    /* Beige */
+    font-family: 'Orbitron', sans-serif;
+    font-weight: 600;
+    font-size: 1.1rem;
+    text-transform: uppercase;
+    margin-left: 25px;
+    transition: color 0.3s ease, transform 0.3s ease;
+}
+
+.navbar-nav .nav-link:hover {
+    color: #ffffff !important;
+    transform: scale(1.1);
+    text-shadow: 0 0 8px rgba(255, 255, 255, 0.5);
+}
+
+/* Botón del menú responsive */
+.navbar-toggler {
+    border: none;
+    background: transparent;
+}
+
+.navbar-toggler-icon {
+    filter: brightness(0) invert(1);
+}
+
+/* BOTÓN NAVBAR (MENÚ) */
+.navbar button {
+    background: none;
+    border: none;
+    color: var(--blanco);
+    font-size: 22px;
+    cursor: pointer;
+    transition: transform 0.2s ease;
+}
+
+.navbar button:hover {
+    transform: scale(1.1);
+}
+
+
+/* ===== CARRUSEL ===== */
+.carousel img {
+    width: -1%;
+    height: 600 px;
+    object-fit: cover;
+}
+
+/* ===== SECCIÓN “LO MÁS VENDIDO” ===== */
+#mas-vendido {
+    text-align: center;
+    padding: 50px 0;
+    background-color: var(--blanco);
+}
+
+#mas-vendido h3 {
+    color: var(--azul);
+    margin-bottom: 40px;
+    font-family: 'Orbitron', sans-serif;
+    font-weight: 700;
+}
+
+/* ===== CARDS ===== */
+/* ======= SECCIÓN DE CARDS ======= */
+.cards {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 30px;
+}
+
+.card {
+    background: var(--beige);
+    border-radius: 20px;
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1);
+    width: 100%;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+    text-align: center;
+    font-family: 'Audiowide', sans-serif;
+    /* 🔹 fuente gamer moderna */
+}
+
+.card-hover:hover {
+    transform: translateY(-10px);
+    box-shadow: 0 10px 20px rgba(0, 0, 0, 0.2);
+}
+
+/* Si usas .card:hover directo */
+.card:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 8px 18px rgba(0, 0, 0, 0.12);
+}
+
+/* ===== IMAGEN ===== */
+.card img {
+    width: 100%;
+    height: 330px;
+    /* 🔹 altura fija para mantener todas iguales */
+    border-top-left-radius: 20px;
+    border-top-right-radius: 20px;
+    object-fit: cover;
+    /* 🔹 recorta sin deformar */
+}
+
+/* ===== TÍTULO ===== */
+.card h6,
+.card .card-title {
+    color: var(--azul);
+    margin-top: 10px;
+    font-family: 'Audiowide', sans-serif;
+    /* 🔹 fuente llamativa */
+    font-weight: 700;
+    font-size: 1.3rem;
+    letter-spacing: 1px;
+    text-transform: uppercase;
+    text-shadow: 0 0 8px rgba(30, 58, 138, 0.5),
+        0 0 12px rgba(59, 130, 246, 0.3);
+    transition: text-shadow 0.3s ease, transform 0.3s ease;
+}
+
+.card h6:hover,
+.card .card-title:hover {
+    text-shadow: 0 0 15px rgba(59, 130, 246, 0.9),
+        0 0 25px rgba(37, 99, 235, 0.6);
+    transform: scale(1.05);
+}
+
+/* ===== PRECIO ===== */
+.card p {
+    font-family: 'Orbitron', sans-serif;
+    /* 🔹 contrasta con el título */
+    font-weight: 800;
+    margin: 5px 0;
+    color: #1e3a8a;
+    font-size: 1.1rem;
+    text-shadow: 0 1px 2px rgba(0, 0, 0, 0.2);
+}
+
+/* ===== BOTÓN ===== */
+.card button,
+.btn-comprar {
+    background-color: var(--azul);
+    color: var(--blanco);
+    border: none;
+    padding: 10px 20px;
+    margin-bottom: 15px;
+    border-radius: 10px;
+    cursor: pointer;
+    transition: background 0.3s ease, transform 0.2s ease, box-shadow 0.2s ease;
+    font-family: 'Audiowide', sans-serif;
+    font-weight: 700;
+    letter-spacing: 0.5px;
+    text-transform: uppercase;
+}
+
+.card button:hover,
+.btn-comprar:hover {
+    background-color: #2742b8;
+    transform: scale(1.05);
+    box-shadow: 0 0 12px rgba(39, 66, 184, 0.5);
+}
+
+/* ===== RESPONSIVE ===== */
+@media (max-width: 768px) {
+    .card img {
+        height: 250px;
+    }
+
+    .card h6 {
+        font-size: 1.1rem;
+    }
+
+    .card p {
+        font-size: 1rem;
+    }
+}
+
+.text-primary {
+    --bs-text-opacity: 1;
+    color: rgb(254 254 254) !important;
+}
+
+/* ===== FOOTER ===== */
+footer {
+    background-color: var(--azul);
+    color: var(--beige);
+    text-align: center;
+    padding: 15px 0;
+    margin-top: 50px;
+    font-family: 'Orbitron', sans-serif;
+    font-weight: 600;
+    letter-spacing: 1px;
+}
+
+/* ===== RESPONSIVE ===== */
+
+/* Tablets (pantallas medianas) */
+@media (max-width: 992px) {
+    .navbar-brand {
+        font-size: 1.8rem;
+    }
+
+    .navbar-brand img {
+        height: 60px;
+    }
+
+    .carousel img {
+        height: 320px;
+    }
+
+    #mas-vendido h3 {
+        font-size: 1.8rem;
+    }
+
+    .card {
+        /* bootstrap grid controla columnas; aquí solo reducimos el ancho visual si lo necesitaras */
+        max-width: 260px;
+    }
+}
+
+/* Celulares (pantallas pequeñas) */
+@media (max-width: 600px) {
+    .navbar {
+        height: 75px;
+        justify-content: space-between;
+        padding: 0 15px;
+    }
+
+    .navbar-brand {
+        font-size: 1.5rem;
+    }
+
+    .navbar-brand img {
+        height: 50px;
+    }
+
+    .carousel img {
+        height: 240px;
+        object-fit: cover;
+    }
+
+    #mas-vendido {
+        padding: 30px 10px;
+    }
+
+    #mas-vendido h3 {
+        font-size: 1.5rem;
+    }
+
+    /* que cada card ocupe el ancho del col de bootstrap; si quieres 1 por fila en móvil duerme con col-12 en HTML,
+       pero con col-6 que tienes se mostrará 2 por fila en móviles pequeños (como en tu captura) */
+    .card {
+        width: 100%;
+        margin: 0 auto;
+    }
+
+    @media (max-width: 991.98px) {
+        .navbar-collapse {
+            position: absolute;
+            top: 95px;
+            /* misma altura que la navbar */
+            left: 0;
+            width: 100%;
+            background-color: #3B82F6;
+            z-index: 999;
+            border-radius: 0 0 10px 10px;
+            box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+        }
+
+        .navbar {
+            position: relative;
+        }
+    }
+}

@@ -1,0 +1,33 @@
+const btnEditar = document.querySelectorAll("#btnEditar");
+const btnEliminar = document.querySelectorAll("#btnEliminar");
+btnEditar.forEach(function (botones) {
+    botones.addEventListener("click", function () {
+        let uname = document.querySelector("#nom")
+        let ucorreo = document.querySelector("#correo")
+        let uclave = document.querySelector("#clave")
+        let rol = document.querySelector("#roles")
+    })
+})
+btnEliminar.forEach(function(botones){
+    botones.addEventListener("click",function(){
+        const idUser =botones.getAttribute("data-id-user")
+        alert("Eliminaremos el usuario con ID: "+idUser)
+        let datosUser = {id_u: idUser};
+        fetch("php/dashboard/usuario_eliminar.php",{
+            method: "POST",
+            headers:{
+                Accept:"aplication/json",
+                "Content-Type": "aplication/json",
+            }, body:JSON.stringify({seleccion: datosUser}),
+        }).then(function(data) {return data.json(); })
+        .then((myJson) => {
+            let longitud_usuario = Object.keys(myJson).length
+            if(longitud_usuario === 0){
+                alert ("No tienes almacenado ningun dato")
+            }else{
+                window.location.reload();
+            }
+        });
+    })
+})
+

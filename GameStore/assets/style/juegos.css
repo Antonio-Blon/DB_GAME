@@ -1,0 +1,294 @@
+@import url('https://fonts.googleapis.com/css2?family=Orbitron:wght@600;700;800&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Audiowide&family=Bebas+Neue&family=Russo+One&display=swap');
+
+/* ======= ESTILOS GENERALES ======= */
+body {
+    font-family: 'Poppins', sans-serif;
+    background-color: #f5f5dc;
+    margin: 0;
+    padding: 0;
+}
+
+.navbar-collapse {
+    background-color: #3B82F6;
+    /* 🔹 mismo azul del navbar */
+    text-align: center;
+    padding: 15px 0;
+    border-radius: 0 0 10px 10px;
+    /* opcional: bordes suaves abajo */
+}
+
+.navbar-collapse .nav-link {
+    color: #f5f5dc !important;
+    /* 🔹 beige para contraste */
+    font-family: 'Orbitron', sans-serif;
+    font-weight: 600;
+    font-size: 1.1rem;
+    text-transform: uppercase;
+    transition: color 0.3s ease, transform 0.3s ease;
+}
+
+.navbar-collapse .nav-link:hover {
+    color: #ffffff !important;
+    transform: scale(1.1);
+    text-shadow: 0 0 8px rgba(255, 255, 255, 0.5);
+}
+
+.navbar {
+    background-color: #3B82F6 !important;
+    /* Azul del diseño */
+    height: 95px;
+    display: flex;
+    align-items: center;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.15);
+}
+
+/* Marca principal */
+.navbar-brand {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    font-family: 'Orbitron', sans-serif;
+    font-weight: 800;
+    font-size: 2.2rem;
+    text-transform: uppercase;
+    color: #f5f5dc !important;
+    /* Beige */
+    letter-spacing: 1.5px;
+    transition: text-shadow 0.3s ease, transform 0.3s ease;
+}
+
+.navbar-brand:hover {
+    text-shadow: 0 0 10px rgba(245, 245, 220, 0.8);
+    transform: scale(1.05);
+}
+
+/* si quieres aplicar el color solo al span en tu HTML */
+.navbar-brand-text {
+    color: var(--beige);
+}
+
+/* Logo (si usas img dentro de brand) */
+.navbar-brand img {
+    height: 75px;
+    width: auto;
+    object-fit: contain;
+    border-radius: 10px;
+    transition: transform 0.3s ease;
+}
+
+.navbar-brand img:hover {
+    transform: scale(1.08);
+}
+
+/* Links del menú */
+.navbar-nav .nav-link {
+    color: #f5f5dc !important;
+    /* Beige */
+    font-family: 'Orbitron', sans-serif;
+    font-weight: 600;
+    font-size: 1.1rem;
+    text-transform: uppercase;
+    margin-left: 25px;
+    transition: color 0.3s ease, transform 0.3s ease;
+}
+
+.navbar-nav .nav-link:hover {
+    color: #ffffff !important;
+    transform: scale(1.1);
+    text-shadow: 0 0 8px rgba(255, 255, 255, 0.5);
+}
+
+/* Botón del menú responsive */
+.navbar-toggler {
+    border: none;
+    background: transparent;
+}
+
+.navbar-toggler-icon {
+    filter: brightness(0) invert(1);
+}
+
+/* BOTÓN NAVBAR (MENÚ) */
+.navbar button {
+    background: none;
+    border: none;
+    color: var(--blanco);
+    font-size: 22px;
+    cursor: pointer;
+    transition: transform 0.2s ease;
+}
+
+.navbar button:hover {
+    transform: scale(1.1);
+}
+
+/* ======= CONTENEDOR ======= */
+.container {
+    text-align: center;
+    padding: 30px;
+}
+
+h2 {
+    color: #1e3a8a;
+    margin-bottom: 30px;
+}
+
+/* ======= FILTROS (PS3 / PS4 / PS5) ======= */
+.filtros {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    margin-bottom: 40px;
+}
+
+.filtros button {
+    background-color: #1e3a8a;
+    color: white;
+    border: none;
+    padding: 10px 20px;
+    border-radius: 10px;
+    cursor: pointer;
+    transition: background 0.3s;
+}
+
+.filtros button:hover {
+    background-color: #2742b8;
+}
+
+/* ======= SECCIÓN DE CARDS ======= */
+.cards {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 30px;
+}
+
+.card {
+    background: #fffbea;
+    border-radius: 20px;
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1);
+    width: 280px;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+    text-align: center;
+    font-family: 'Audiowide', sans-serif;
+}
+
+.card:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 8px 18px rgba(0, 0, 0, 0.15);
+}
+
+/* ===== IMAGEN ===== */
+.card img {
+    width: 100%;
+    height: 330px;
+    border-top-left-radius: 20px;
+    border-top-right-radius: 20px;
+    object-fit: cover;
+}
+
+/* ===== TÍTULO ===== */
+.card h3 {
+    color: #1e3a8a;
+    margin-top: 10px;
+    font-family: 'Audiowide', sans-serif;
+    font-weight: 700;
+    font-size: 1.3rem;
+    letter-spacing: 1px;
+    text-transform: uppercase;
+    text-shadow: 0 0 8px rgba(30, 58, 138, 0.5),
+        0 0 12px rgba(59, 130, 246, 0.3);
+    transition: text-shadow 0.3s ease, transform 0.3s ease;
+}
+
+.card h3:hover {
+    text-shadow: 0 0 15px rgba(59, 130, 246, 0.9),
+        0 0 25px rgba(37, 99, 235, 0.6);
+    transform: scale(1.05);
+}
+
+/* ===== PRECIO ===== */
+.card p {
+    font-family: 'Orbitron', sans-serif;
+    font-weight: 800;
+    margin: 5px 0;
+    color: #1e3a8a;
+    font-size: 1.1rem;
+    text-shadow: 0 1px 2px rgba(0, 0, 0, 0.2);
+}
+
+/* ===== BOTÓN ===== */
+.card button {
+    background-color: #1e3a8a;
+    color: #fff;
+    border: none;
+    padding: 10px 20px;
+    margin-bottom: 15px;
+    border-radius: 10px;
+    cursor: pointer;
+    transition: background 0.3s ease, transform 0.2s ease, box-shadow 0.2s ease;
+    font-family: 'Audiowide', sans-serif;
+    font-weight: 700;
+    letter-spacing: 0.5px;
+    text-transform: uppercase;
+}
+
+.card button:hover {
+    background-color: #2742b8;
+    transform: scale(1.05);
+    box-shadow: 0 0 12px rgba(39, 66, 184, 0.5);
+}
+
+/* ===== RESPONSIVE ===== */
+@media (max-width: 1024px) {
+    .cards {
+        gap: 20px;
+    }
+
+    .card {
+        width: 240px;
+    }
+}
+
+@media (max-width: 768px) {
+    .cards {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .card {
+        width: 90%;
+    }
+
+    .card img {
+        height: 250px;
+    }
+
+    .card h3 {
+        font-size: 1.1rem;
+    }
+
+    .card p {
+        font-size: 1rem;
+    }
+
+    @media (max-width: 991.98px) {
+        .navbar-collapse {
+            position: absolute;
+            top: 95px;
+            /* misma altura que la navbar */
+            left: 0;
+            width: 100%;
+            background-color: #3B82F6;
+            z-index: 999;
+            border-radius: 0 0 10px 10px;
+            box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+        }
+
+        .navbar {
+            position: relative;
+        }
+    }
+
+}
